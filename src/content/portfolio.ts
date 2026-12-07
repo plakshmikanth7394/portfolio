@@ -104,7 +104,7 @@ export const hackathons = {
 };
 
 export const codingProfiles: CodingProfile[] = [
-  { platform: "GitHub", monogram: "GH", url: null },
+  { platform: "GitHub", monogram: "GH", url: "https://github.com/plakshmikanth7394" },
   { platform: "LeetCode", monogram: "LC", url: null },
   { platform: "HackerRank", monogram: "HR", url: null },
   { platform: "CodeChef", monogram: "CC", url: null },
@@ -116,9 +116,9 @@ export const contact: {
   phone: { display: string; tel: string } | null;
   linkedin: string | null;
 } = {
-  email: "userexists964@gmail.com",
+  email: "plakshmikanth7394@gmail.com",
   phone: { display: "+91 91219 79992", tel: "+919121979992" },
-  linkedin: null,
+  linkedin: "https://www.linkedin.com/in/lakshmikanth-pullagura-a14057427",
 };
 
 export const navItems = [

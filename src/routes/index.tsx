@@ -400,8 +400,8 @@ function Index() {
             id="profiles"
             index="08"
             eyebrow="Coding Profiles"
-            title="Practice, tracked soon."
-            lead="Profile links will be added here once they're ready to share."
+            title="Where I practice."
+            lead="Profile links appear here as they're added."
           />
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {codingProfiles.map((p, i) => (
@@ -410,7 +410,9 @@ function Index() {
                   {p.monogram}
                 </span>
                 <h3 className="mt-5 font-display text-lg font-bold text-foreground">{p.platform}</h3>
-                <p className="mt-1 text-sm text-muted-foreground">Profile coming soon</p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  {p.url ? "Profile available" : "Profile coming soon"}
+                </p>
                 {p.url ? (
                   <a
                     href={p.url}
@@ -469,7 +471,7 @@ function Index() {
               icon={<span className="font-display text-lg font-bold">in</span>}
               label="LinkedIn"
               value={contact.linkedin ? "View LinkedIn profile" : null}
-              placeholder="LinkedIn profile to be added"
+              placeholder="\n"
               href={contact.linkedin}
               action="Open LinkedIn"
               method="linkedin"
@@ -555,7 +557,7 @@ function ContactCard({
           aria-disabled="true"
           className="mt-8 inline-flex h-9 w-fit items-center rounded-full border border-dashed border-glass-border px-4 text-sm text-muted-foreground"
         >
-          Coming soon
+          {""}
         </span>
       )}
     </article>
